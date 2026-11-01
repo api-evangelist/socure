@@ -1,4 +1,4 @@
-# socure (socure)
+# Socure
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,202 +66,212 @@
 
 Socure is the leading vertically-integrated digital identity verification and fraud-prevention platform, used by 3,000+ banks, fintechs, crypto exchanges, marketplaces, gaming operators, and public-sector agencies. The ID+ API exposes Socure's KYC, document verification (DocV), Sigma fraud models, RiskScore (email / phone / address), Global Watchlist screening, Deceased Check, eCBSV, Digital Intelligence (SigmaDevice), Graph Intelligence, Account Intelligence, Prefill, and Decision modules through a single multi-module REST call, complemented by the RiskOS orchestration platform, native mobile SDKs, and webhook event streams. Socure is headquartered in Incline Village, Nevada with origins in New York City.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/socure/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/socure/refs/heads/main/apis.yml)
+**Areas:** Orchestration · Workflows · Identity Verification · Fraud Prevention · Alerts · Monitoring · KYC
 
-## Scope
+## Socure on APIs.io
 
-- **Position:** Consuming
+Everything profiled for Socure is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/socure/](https://apis.io/providers/socure/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (5)
 
-- **Created:** 2026-05-25
-- **Modified:** 2026-05-25
+- [Socure RiskOS API](https://apis.io/apis/socure/socure-riskos-api/) — RiskOS is Socure's identity and fraud orchestration platform that combines ID+ modules, customer-configured workflows, case management, and a no-code rules…
+- [socure Alerts API](https://apis.io/apis/socure/socure-alerts-api/) — The Alerts API from socure — 2 operation(s) for alerts.
+- [socure Monitoring API](https://apis.io/apis/socure/socure-monitoring-api/) — The Monitoring API from socure — 2 operation(s) for monitoring.
+- [socure Transactions API](https://apis.io/apis/socure/socure-transactions-api/) — DocV session orchestration
+- [socure Uploads API](https://apis.io/apis/socure/socure-uploads-api/) — Document and selfie upload management
 
-## APIs
+### Published properties
 
-### Socure ID+ API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The Socure ID+ API is the unified REST surface for the ID+ platform, exposing every module — KYC (Socure Verify), eCBSV, Sigma Identity Fraud, Sigma Synthetic, Sigma First-Party Fraud, Email/Phone/Address RiskScore, Digital Intelligence, Graph Intelligence, Global Watchlist Screening, Deceased Check, Account Intelligence, Prefill, and the Decision rules engine — through a single multi-module POST that returns a combined response with referenceId, decision, KYC, fraud, and risk score blocks.
+#### Arazzo workflows (9)
 
-- **Human URL:** [https://developer.socure.com/reference/idplus](https://developer.socure.com/reference/idplus)
+Multi-step workflows that chain operations into a business task.
 
-#### Tags
+- [Socure Bank Account Onboarding](https://apis.io/arazzos/socure/socure-bank-account-onboarding-workflow/)
+- [Socure Contact Risk Then Decision](https://apis.io/arazzos/socure/socure-contact-risk-then-decision-workflow/)
+- [Socure DocV Then Identity](https://apis.io/arazzos/socure/socure-docv-then-identity-workflow/)
+- [Socure DocV Verify And Poll](https://apis.io/arazzos/socure/socure-docv-verify-and-poll-workflow/)
+- [Socure Fraud And Device Risk Screen](https://apis.io/arazzos/socure/socure-fraud-device-risk-screen-workflow/)
+- [Socure Identity Decision Branch](https://apis.io/arazzos/socure/socure-identity-decision-branch-workflow/)
+- [Socure KYC Watchlist Enroll](https://apis.io/arazzos/socure/socure-kyc-watchlist-enroll-workflow/)
+- [Socure Monitoring Offboard](https://apis.io/arazzos/socure/socure-monitoring-offboard-workflow/)
+- [Socure Watchlist Alert Triage](https://apis.io/arazzos/socure/socure-watchlist-alert-triage-workflow/)
 
-- Identity Verification
-- Fraud Prevention
-- KYC
-- Compliance
-- AML
+#### AsyncAPI (2)
 
-#### Properties
+Event-driven and webhook contracts.
 
-- [Documentation](https://developer.socure.com/reference/idplus)
-- [Documentation](https://developer.socure.com/docs/id-plus/endpoints-and-apis/api-endpoints)
-- [Documentation](https://developer.socure.com/reference/authentication)
-- [OpenAPI](openapi/socure-idplus-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/socure-idplus-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-idplus-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/socure-idplus-request-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/socure-idplus-response-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/socure-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+- [Socure DocV Webhooks](https://apis.io/asyncapis/socure/socure-docv-asyncapi/)
+- [Socure Global Watchlist Monitoring Webhooks](https://apis.io/asyncapis/socure/socure-watchlist-asyncapi/)
 
-### Socure Predictive DocV API
+#### Event channels (2)
 
-Predictive Document Verification (DocV) verifies government-issued ID documents and matches them to a live selfie with liveness detection. Includes a session-orchestration REST API (create transaction, retrieve decision, manage uploads) and a webhook stream (`APP_OPENED`, `DOCUMENTS_UPLOADED`, `VERIFICATION_COMPLETED`, `SESSION_EXPIRED`) for asynchronous notification of session lifecycle events.
+Individual events and webhooks the provider emits.
 
-- **Human URL:** [https://developer.socure.com/docs/id-plus/modules/docv/docv-overview](https://developer.socure.com/docs/id-plus/modules/docv/docv-overview)
+- [docv/events](https://apis.io/channels/socure/docv-events/)
+- [watchlist/alerts](https://apis.io/channels/socure/watchlist-alerts/)
 
-#### Tags
+#### Agentic access (1)
 
-- Identity Verification
-- Document Verification
-- Biometrics
-- Liveness
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Properties
+- [Socure Agentic Access](https://apis.io/agentic-access/socure/socure-agentic-access/)
 
-- [Documentation](https://developer.socure.com/docs/id-plus/modules/docv/docv-overview)
-- [Documentation](https://developer.socure.com/docs/webhooks/docv-events)
-- [OpenAPI](openapi/socure-docv-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/socure-docv-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-docv-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/socure-docv-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
+#### JSON Schema (2)
 
-### Socure Global Watchlist Monitoring API
+The data models the API reads and writes.
 
-Continuous monitoring of customers against global sanctions lists (OFAC, UN, EU, HMT, DFAT), PEP lists, and adverse media. Submit profiles for ongoing screening, retrieve match alerts, manage match dispositions, and receive webhook callbacks when a customer matches a newly added or updated list entry.
+- [Socure ID+ Request](https://apis.io/schemas/socure/socure-idplus-request/)
+- [Socure ID+ Response](https://apis.io/schemas/socure/socure-idplus-response/)
 
-- **Human URL:** [https://developer.socure.com/docs/id-plus/modules/global-watchlist/configuration/watchlist-monitoring-overview](https://developer.socure.com/docs/id-plus/modules/global-watchlist/configuration/watchlist-monitoring-overview)
+#### JSON Structure (1)
 
-#### Tags
+Data models expressed in JSON Structure.
 
-- AML
-- Compliance
-- Watchlist
-- Sanctions
-- PEP
+- [Socure Idplus Structure](https://apis.io/json-structure/socure/socure-idplus-structure/)
 
-#### Properties
+#### JSON-LD (1)
 
-- [Documentation](https://developer.socure.com/docs/id-plus/modules/global-watchlist/global-watchlist-overview)
-- [Documentation](https://developer.socure.com/docs/id-plus/modules/global-watchlist/configuration/watchlist-monitoring-overview)
-- [OpenAPI](openapi/socure-watchlist-monitoring-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/socure-watchlist-monitoring-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-watchlist-monitoring-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/socure-watchlist-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
+Linked-data contexts for the provider's vocabulary.
 
-### Socure Decision API
+- [Socure Context](https://apis.io/jsonld/socure/socure-context/)
 
-Socure's rule-based decisioning module returns a single deterministic outcome — accept, reject, review, refer, or resubmit — derived from ID+ module scores and customer-configured rules. Decision rules are authored in the Socure Console and applied on every ID+ call when the `decision.module` block is included in the request modules array.
+#### Vocabulary (1)
 
-- **Human URL:** [https://developer.socure.com/docs/id-plus/modules/decision](https://developer.socure.com/docs/id-plus/modules/decision)
+The provider's domain terms, defined.
 
-#### Tags
+- [Socure Vocabulary](https://apis.io/vocabularies/socure/socure-vocabulary/)
 
-- Decisioning
-- Rules Engine
-- Identity Verification
+#### Examples (3)
 
-#### Properties
+Example requests and responses.
 
-- [Documentation](https://developer.socure.com/docs/id-plus/modules/decision)
-- [OpenAPI](openapi/socure-decision-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/socure-decision-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-decision-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Socure Docv Create Transaction Example](https://apis.io/examples/socure/socure-docv-create-transaction-example/)
+- [Socure Docv Webhook Example](https://apis.io/examples/socure/socure-docv-webhook-example/)
+- [Socure Idplus Kyc Example](https://apis.io/examples/socure/socure-idplus-kyc-example/)
 
-### Socure Account Intelligence API
+#### Collections (15)
 
-Real-time validation of US bank accounts — verifying open/closed status, ownership (name match), and account-type signals. Powers funding-account checks for fintech onboarding, payroll, and ACH origination flows without requiring micro-deposits or end-user credentials.
+Postman and Open Collection request collections.
 
-- **Human URL:** [https://developer.socure.com/docs/id-plus/modules/account-intelligence](https://developer.socure.com/docs/id-plus/modules/account-intelligence)
+- [Socure Account Intelligence API](https://apis.io/collections/socure/open-socure-account-intelligence-api/)
+- [Socure Account Intelligence Alerts API](https://apis.io/collections/socure/open-socure-alerts-api/)
+- [Socure Account Intelligence Decision API](https://apis.io/collections/socure/open-socure-decision-api/)
+- [Socure Predictive DocV API](https://apis.io/collections/socure/open-socure-docv-api/)
+- [Socure Account Intelligence ID+ API](https://apis.io/collections/socure/open-socure-id-api/)
+- [Socure ID+ API](https://apis.io/collections/socure/open-socure-idplus-api/)
+- [Socure Account Intelligence Monitoring API](https://apis.io/collections/socure/open-socure-monitoring-api/)
+- [Socure Account Intelligence Transactions API](https://apis.io/collections/socure/open-socure-transactions-api/)
+- [Socure Account Intelligence Uploads API](https://apis.io/collections/socure/open-socure-uploads-api/)
+- [Socure Global Watchlist Monitoring API](https://apis.io/collections/socure/open-socure-watchlist-monitoring-api/)
+- [Socure Account Intelligence API](https://apis.io/collections/socure/postman-socure-account-intelligence-api/)
+- [Socure Decision API](https://apis.io/collections/socure/postman-socure-decision-api/)
+- [Socure Predictive DocV API](https://apis.io/collections/socure/postman-socure-docv-api/)
+- [Socure ID+ API](https://apis.io/collections/socure/postman-socure-idplus-api/)
+- [Socure Global Watchlist Monitoring API](https://apis.io/collections/socure/postman-socure-watchlist-monitoring-api/)
 
-#### Tags
+#### Governance rules (3)
 
-- Bank Account Verification
-- Account Validation
-- Open Banking
+Spectral rulesets for the provider's contracts.
 
-#### Properties
+- [Socure — asyncapi rules](https://apis.io/rules/socure/socure-asyncapi-spectral-rules/)
+- [Socure — jsonschema rules](https://apis.io/rules/socure/socure-jsonschema-spectral-rules/)
+- [Socure API Rules](https://apis.io/rules/socure/socure-rules/)
 
-- [Documentation](https://developer.socure.com/docs/id-plus/modules/account-intelligence)
-- [OpenAPI](openapi/socure-account-intelligence-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/socure-account-intelligence-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-account-intelligence-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Security (3)
 
-### Socure RiskOS API
+Authentication, trust centre, and vulnerability disclosure.
 
-RiskOS is Socure's identity and fraud orchestration platform that combines ID+ modules, customer-configured workflows, case management, and a no-code rules editor under a unified API. RiskOS Enterprise supports custom workflow deployments; RiskOS Launch is the self-serve productized workflow offering. Note - the RiskOS API surface is gated behind customer onboarding; this profile tracks the documentation entry point only.
+- [Socure Authentication](https://apis.io/security/socure/socure-authentication/)
+- [Socure Domain Security](https://apis.io/security/socure/socure-domain-security/)
+- [Socure Vulnerability Disclosure](https://apis.io/security/socure/socure-vulnerability-disclosure/)
 
-- **Human URL:** [https://help.socure.com/riskos/docs](https://help.socure.com/riskos/docs)
+#### Plans and pricing (1)
 
-#### Tags
+Published plans, tiers and prices.
 
-- Orchestration
-- Workflows
-- Identity Verification
-- Fraud Prevention
+- [Socure Plans Pricing](https://apis.io/plans/socure/socure-plans-pricing/)
 
-#### Properties
+#### Rate limits (1)
 
-- [Documentation](https://help.socure.com/riskos/docs)
-- [Postman Collection](collections/socure-account-intelligence-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-account-intelligence-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/socure-decision-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-decision-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/socure-docv-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-docv-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/socure-idplus-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-idplus-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/socure-watchlist-monitoring-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/socure-watchlist-monitoring-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published request limits.
 
-## Common Properties
+- [Socure Rate Limits](https://apis.io/rate-limits/socure/socure-rate-limits/)
 
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Portal](https://www.socure.com)
-- [Portal](https://developer.socure.com)
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Socure Finops](https://apis.io/finops/socure/socure-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.socure.com/)
 - [Documentation](https://developer.socure.com/docs)
-- [Documentation](https://developer.socure.com/reference)
-- [Getting Started](https://developer.socure.com/docs/id-plus/getting-started)
-- [Getting Started](https://developer.socure.com/docs/id-plus/getting-started/quick-start-guide)
-- [Authentication](https://developer.socure.com/reference/authentication)
-- [Products Page](https://www.socure.com/products)
+- [Getting started](https://developer.socure.com/docs/id-plus/getting-started)
 - [Pricing](https://www.socure.com/pricing)
-- [About Us](https://www.socure.com/company/about)
-- [Contact Us](https://www.socure.com/company/contact)
-- [Blog](https://www.socure.com/blog)
-- [Blog](https://www.socure.com/news)
-- [Resource Center](https://www.socure.com/resources)
-- [Case Studies](https://www.socure.com/customers)
-- [Privacy Policy](https://www.socure.com/legal/privacy-policy)
-- [Terms of Service](https://www.socure.com/legal/terms)
-- [Trust Center](https://trust.socure.com)
-- [Status Page](https://status.socure.com)
-- [Careers](https://www.socure.com/careers)
-- [GitHub Organization](https://github.com/socure-inc)
-- [SDK](https://github.com/socure-inc/socure-docv-sdk-ios)
-- [SDK](https://github.com/socure-inc/socure-docv-sdk-android)
-- [SDK](https://github.com/socure-inc/socure-docv-demo-app-react-native)
-- [SDK](https://github.com/socure-inc/socure-sigmadevice-sdk-ios)
-- [SDK](https://github.com/socure-inc/socure-sigmadevice-sdk-android)
-- [SDK](https://github.com/socure-inc/socure-sigmadevice-demo-app-react-native)
-- [Tool](https://github.com/socure-inc/riskos-integration-skill)
-- [LinkedIn](https://www.linkedin.com/company/socure-inc-)
-- [Twitter](https://twitter.com/socure)
-- [YouTube](https://www.youtube.com/c/Socure)
-- [Webhooks](https://developer.socure.com/docs/webhooks/docv-events)
 - [Support](https://help.socure.com)
-- [Documentation](https://help.socure.com/riskos/docs)
-- [Documentation](https://developer.socure.us)
-- [Plans](plans/socure-plans-pricing.yml)
-- [Rate Limits](rate-limits/socure-rate-limits.yml)
-- [Fin Ops](finops/socure-finops.yml)
-- [Vocabulary](vocabulary/socure-vocabulary.yml)
-- [Spectral Rules](rules/socure-rules.yml)
-- [Features](undefined)
+- [Blog](https://www.socure.com/blog)
+- [Trust centre](https://trust.socure.com)
+- [Terms of service](https://www.socure.com/legal/terms)
+- [Privacy policy](https://www.socure.com/legal/privacy-policy)
+- [GitHub](https://github.com/socure-inc)
+- [Status](https://status.socure.com)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** info@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 56.7** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 63.6 |
+| Contract governance | 27.3 |
+| Operational transparency | 47.4 |
+| Developer ergonomics | 63.1 |
+| Access clarity | 47.4 |
+
+**Agent readiness 20.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/socure/](https://apis.io/providers/socure/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Socure: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/socure/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
