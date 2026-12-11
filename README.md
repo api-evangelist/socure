@@ -171,6 +171,15 @@ Postman and Open Collection request collections.
 - [Socure ID+ API](https://apis.io/collections/socure/postman-socure-idplus-api/)
 - [Socure Global Watchlist Monitoring API](https://apis.io/collections/socure/postman-socure-watchlist-monitoring-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Socure Alerts Api Phrasing Overlay](https://apis.io/overlays/socure/socure-alerts-api-phrasing-overlay/)
+- [Socure Monitoring Api Phrasing Overlay](https://apis.io/overlays/socure/socure-monitoring-api-phrasing-overlay/)
+- [Socure Transactions Api Phrasing Overlay](https://apis.io/overlays/socure/socure-transactions-api-phrasing-overlay/)
+- [Socure Uploads Api Phrasing Overlay](https://apis.io/overlays/socure/socure-uploads-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -179,19 +188,21 @@ Spectral rulesets for the provider's contracts.
 - [Socure — jsonschema rules](https://apis.io/rules/socure/socure-jsonschema-spectral-rules/)
 - [Socure API Rules](https://apis.io/rules/socure/socure-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Socure Authentication](https://apis.io/security/socure/socure-authentication/)
 - [Socure Domain Security](https://apis.io/security/socure/socure-domain-security/)
+- [Socure Trust Center](https://apis.io/security/socure/socure-trust-center/)
 - [Socure Vulnerability Disclosure](https://apis.io/security/socure/socure-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Socure Plans Pricing](https://apis.io/plans/socure/socure-plans-pricing/)
+- [Socure Price Estimates](https://apis.io/plans/socure/socure-price-estimates/)
 
 #### Rate limits (1)
 
@@ -212,9 +223,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.socure.com/)
 - [Documentation](https://developer.socure.com/docs)
 - [Getting started](https://developer.socure.com/docs/id-plus/getting-started)
+- [API reference](https://help.socure.com/riskos/reference)
 - [Pricing](https://www.socure.com/pricing)
 - [Support](https://help.socure.com)
+- [Changelog](https://help.socure.com/riskos/page/release-notes)
 - [Blog](https://www.socure.com/blog)
+- [Security](https://www.socure.com/security)
+- [Compliance](https://trust.socure.com/)
 - [Trust centre](https://trust.socure.com)
 - [Terms of service](https://www.socure.com/legal/terms)
 - [Privacy policy](https://www.socure.com/legal/privacy-policy)
@@ -223,18 +238,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 60.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
 | Contract quality | 63.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 47.4 |
-| Developer ergonomics | 63.1 |
-| Access clarity | 47.4 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 67.9 |
+| Access clarity | 63.8 |
 
-**Agent readiness 20.0** — agent-aware
+**Agent readiness 19.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -247,7 +262,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -259,6 +274,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
