@@ -98,12 +98,13 @@ Multi-step workflows that chain operations into a business task.
 - [Socure Monitoring Offboard](https://apis.io/arazzos/socure/socure-monitoring-offboard-workflow/)
 - [Socure Watchlist Alert Triage](https://apis.io/arazzos/socure/socure-watchlist-alert-triage-workflow/)
 
-#### AsyncAPI (2)
+#### AsyncAPI (3)
 
 Event-driven and webhook contracts.
 
 - [Socure DocV Webhooks](https://apis.io/asyncapis/socure/socure-docv-asyncapi/)
 - [Socure Global Watchlist Monitoring Webhooks](https://apis.io/asyncapis/socure/socure-watchlist-asyncapi/)
+- [Socure Webhooks](https://apis.io/asyncapis/socure/socure-webhooks/)
 
 #### Event channels (2)
 
